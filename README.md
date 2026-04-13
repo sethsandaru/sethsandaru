@@ -18,11 +18,10 @@ Fun facts:
  - I do cardio almost every day (20~30 mins, after working hours). Favorites: Running & Jump Rope 🏃‍♂️
  - I love to try every kind of beer (but <=6.5% 🥹)
 
-## My up-n-running projects/products 😎
+## My cool stuff 😎
 
 - [Seth's Tech Blog - where I share tech tips, knowledge, and tricks 🧑‍💻](https://sethphat.dev)
 - [Seth's Travel Diary - my travel journeys 🌴](https://travelled.sethphat.dev)
-- [RenderPDF.io - developer-friendly API to render HTML to PDFs in seconds 😎](https://renderpdf.io)
 - [ShipSaaS - Awesome open-sourced libraries for your PHP/Laravel apps](https://github.com/shipsaas) / [ShipSaaS.Tech](https://shipsaas.tech) 🔥
 
 
