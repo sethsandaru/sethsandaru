@@ -21,7 +21,8 @@ Fun facts:
 ## My cool stuff 😎
 
 - [Seth's Tech Blog - where I share tech tips, knowledge, and tricks 🧑‍💻](https://sethphat.dev)
-- [Seth's Travel Diary - my travel journeys 🌴](https://travelled.sethphat.dev)
+- [Seth's Travel Diary - my travel journeys 🌴](https://seth.wayfolio.blog)
+- [Build your own Travel Diary/Blog on Wayfolio.blog 🚂](https://wayfolio.blog)
 - [ShipSaaS - Awesome open-sourced libraries for your PHP/Laravel apps](https://github.com/shipsaas) / [ShipSaaS.Tech](https://shipsaas.tech) 🔥
 
 
