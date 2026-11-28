@@ -17,6 +17,7 @@ Fun facts:
    - And then, **PHP** (2010) 😎 
  - I do cardio almost every day (20~30 mins, after working hours). Favorites: Running & Jump Rope 🏃‍♂️
  - I love to try every kind of beer (but <=6.5% 🥹)
+ - Yes, I’m among the few who still write code manually every day. It’s what I love, and I love that I get to do it! 😄
 
 ## My cool stuff 😎
 
